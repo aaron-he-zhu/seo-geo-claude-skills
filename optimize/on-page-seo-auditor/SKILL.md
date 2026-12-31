@@ -11,7 +11,7 @@
 Install the active skill from the bundle:
 
 ```
-npx skills add aaron-he-zhu/aaron-marketing-skills -s on-page-seo-auditor
+npx skills add aaron-he-zhu/aaron-marketing-skills -s on-page-seo-checker
 ```
 
 Full 20 → 16 mapping: see the repo [README](https://github.com/aaron-he-zhu/seo-geo-claude-skills#readme).
