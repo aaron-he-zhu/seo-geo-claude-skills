@@ -4,7 +4,7 @@
 > **This is now a signpost repo — the skills live in [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills).**
 > The 16 SEO/GEO skills listed below are actively developed there, as one of 7 disciplines in a 120-skill bundle sharing one contract, eight benchmark-driven gates, and keyless data connectors. This repo's former standalone 20-skill line is preserved, unchanged, at tag [`v9.9.12`](https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/v9.9.12) and receives no updates — already-installed copies keep working; new installs come from the bundle.
 
-16 skills covering **research → build → optimize → monitor**, gated by [CORE-EEAT](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) (content quality) and [CITE](https://github.com/aaron-he-zhu/cite-domain-rating) (domain authority). Entrypoint command: `/aaron-marketing:seo-geo`.
+16 skills covering **survey → implement → tune → evaluate**, gated by [CORE-EEAT](https://github.com/aaron-he-zhu/core-eeat-content-benchmark) (content quality) and [CITE](https://github.com/aaron-he-zhu/cite-domain-rating) (domain authority). Entrypoint command: `/aaron-marketing:seo-geo`.
 
 ## Install (from the umbrella bundle)
 
@@ -52,27 +52,27 @@
 
 | This repo (v9.9.x) | In [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) |
 |---|---|
-| `research/keyword-research` | `seo-geo/research/keyword-research` |
-| `research/competitor-analysis` | `seo-geo/research/competitor-analysis` |
-| `research/serp-analysis` | `seo-geo/research/serp-analysis` |
-| `research/content-gap-analysis` | `seo-geo/research/content-gap-analysis` |
-| `build/seo-content-writer` | merged into `seo-geo/build/content-writer` |
-| `build/geo-content-optimizer` | `seo-geo/build/geo-content-optimizer` |
-| `build/meta-tags-optimizer` | merged into `seo-geo/build/serp-markup-builder` |
-| `build/schema-markup-generator` | merged into `seo-geo/build/serp-markup-builder` |
-| `optimize/content-refresher` | merged into `seo-geo/build/content-writer` |
-| `optimize/internal-linking-optimizer` | merged into `seo-geo/optimize/site-structure-optimizer` |
-| `optimize/on-page-seo-auditor` | `seo-geo/optimize/on-page-seo-auditor` |
-| `optimize/technical-seo-checker` | `seo-geo/optimize/technical-seo-checker` |
-| `monitor/rank-tracker` | `seo-geo/monitor/rank-tracker` |
-| `monitor/performance-reporter` | merged into `seo-geo/monitor/performance-monitor` |
-| `monitor/alert-manager` | merged into `seo-geo/monitor/performance-monitor` |
-| `monitor/backlink-analyzer` | merged into `seo-geo/monitor/offsite-signal-analyzer` |
-| `cross-cutting/content-quality-auditor` | `seo-geo/optimize/content-quality-auditor` |
-| `cross-cutting/domain-authority-auditor` | `seo-geo/monitor/domain-authority-auditor` |
-| `cross-cutting/entity-optimizer` | `protocol/entity-optimizer` |
+| `research/keyword-research` | `seo-geo/survey/keyword-research` |
+| `research/competitor-analysis` | `seo-geo/survey/competitor-analysis` |
+| `research/serp-analysis` | `seo-geo/survey/serp-analysis` |
+| `research/content-gap-analysis` | `seo-geo/survey/content-gap-analysis` |
+| `build/seo-content-writer` | merged into `seo-geo/implement/content-writer` |
+| `build/geo-content-optimizer` | `seo-geo/implement/geo-content-optimizer` |
+| `build/meta-tags-optimizer` | merged into `seo-geo/implement/serp-markup-builder` |
+| `build/schema-markup-generator` | merged into `seo-geo/implement/serp-markup-builder` |
+| `optimize/content-refresher` | merged into `seo-geo/implement/content-writer` |
+| `optimize/internal-linking-optimizer` | merged into `seo-geo/tune/site-structure-optimizer` |
+| `optimize/on-page-seo-auditor` | renamed to `seo-geo/tune/on-page-seo-checker` |
+| `optimize/technical-seo-checker` | `seo-geo/tune/technical-seo-checker` |
+| `monitor/rank-tracker` | `seo-geo/evaluate/rank-tracker` |
+| `monitor/performance-reporter` | merged into `seo-geo/evaluate/performance-monitor` |
+| `monitor/alert-manager` | merged into `seo-geo/evaluate/performance-monitor` |
+| `monitor/backlink-analyzer` | merged into `seo-geo/evaluate/offsite-signal-analyzer` |
+| `cross-cutting/content-quality-auditor` | `seo-geo/tune/content-quality-auditor` |
+| `cross-cutting/domain-authority-auditor` | `seo-geo/evaluate/domain-authority-auditor` |
+| `cross-cutting/entity-optimizer` | renamed to `protocol/entity-registry` |
 | `cross-cutting/memory-management` | `protocol/memory-management` |
 
-The umbrella also adds `seo-geo/build/page-play-builder` and folds site-architecture and AI-traffic monitoring into `site-structure-optimizer` / `offsite-signal-analyzer` — capabilities this line never had.
+The umbrella also adds `seo-geo/implement/page-play-builder` and folds site-architecture and AI-traffic monitoring into `site-structure-optimizer` / `offsite-signal-analyzer` — capabilities this line never had.
 
 </details>
