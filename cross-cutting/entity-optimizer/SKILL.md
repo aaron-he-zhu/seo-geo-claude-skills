@@ -4,7 +4,7 @@
 > `seo-geo-claude-skills` is now a **signpost** repo — its skills are no longer developed here.
 > This file exists only so older links to `cross-cutting/entity-optimizer/` keep resolving.
 
-**Active version:** [`protocol/entity-optimizer`](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/protocol/entity-optimizer) in the [`aaron-marketing-skills`](https://github.com/aaron-he-zhu/aaron-marketing-skills) bundle.
+**Active version:** [`protocol/entity-registry`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/main/protocol/entity-registry/SKILL.md) in the [`aaron-marketing-skills`](https://github.com/aaron-he-zhu/aaron-marketing-skills) bundle.
 
 **Frozen standalone copy** (unchanged, tag `v9.9.12`): [`cross-cutting/entity-optimizer/SKILL.md`](https://github.com/aaron-he-zhu/seo-geo-claude-skills/blob/v9.9.12/cross-cutting/entity-optimizer/SKILL.md).
 
